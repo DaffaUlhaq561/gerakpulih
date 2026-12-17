@@ -1,0 +1,9 @@
+# Contoh konfigurasi local.properties untuk GerakPulih
+# Salin file ini menjadi 'local.properties' di root folder project ini
+
+# Path Android SDK (sesuaikan lokasi SDK di komputer Anda)
+# sdk.dir=/Users/USERNAME/Library/Android/sdk
+
+# Konfigurasi Backend & Fake Service
+USE_FAKE_POSE=true
+POSE_SERVER_URL=http://10.0.2.2:8000/

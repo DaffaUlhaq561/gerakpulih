@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio / Gradle build outputs
+app/build/
+.navigation/
+
+# Python / FastAPI server
+__pycache__/
+*.py[cod]
+*$py.class
+server/venv/
+server/.venv/
+.venv/
+server/.pytest_cache/
+.env
+
+# Log files
+*.log
