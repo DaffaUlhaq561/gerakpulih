@@ -70,6 +70,6 @@ Bikin PR di GitHub: **Pull requests > New pull request**, base `main` ← compar
 
 ## Kalau bingung
 
-- Tidak sengaja commit di main: jangan push, tanya di grup dulu.
+- Tidak sengaja commit di main: jangan langsung push, tanya terlebih dahulu kepada teman kelompok untuk masalahnya.
 - Push ditolak: jalankan `git pull origin <branch-kamu>`, lalu push lagi.
 - Konflik terus: kerja hanya di folder bagianmu dan merge `main` sesering mungkin.
